@@ -1,0 +1,17 @@
+{
+  "name": "editor-tools",
+  "version": "1.0.0",
+  "factorio_version": "2.0",
+  "title": "Editor Tools",
+  "author": "jimbroof",
+  "description": "Adds some editor tools pulled from the Blueprint Sandboxes mod.",
+  "homepage": "https://github.com/jimbr00f/editor-tools",
+  "dependencies": [
+    "base >= 2.0.46",
+    "? EditorExtensions >= 2.3.0",
+    "? factorissimo-2-notnotmelon",
+    "! space-exploration",
+    "! Factorissimo2",
+    "! Factorissimo2-Space-Age-Port"
+  ]
+}

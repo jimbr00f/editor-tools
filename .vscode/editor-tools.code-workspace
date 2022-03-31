@@ -1,0 +1,16 @@
+{
+    "folders": [
+        {
+            "path": ".."
+        }
+    ],
+    "settings": {
+        "search.exclude": {
+            "**/*.png": true,
+        },
+        "files.exclude": {
+            "**/.git": true,
+            "**/*.xcf": true,
+        },
+    }
+}
